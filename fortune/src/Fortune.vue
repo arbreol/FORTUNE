@@ -135,16 +135,29 @@ export default {
 
 <style scoped>
 /* 배경 */
-.sky {
-  position: fixed;
+html,
+body {
+  margin: 0;
+  padding: 0;
   width: 100%;
   height: 100%;
   background: #020617;
+}
+
+.sky {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #020617;
+
   display: flex;
-  justify-content: flex-start;
-  align-items: center;
   flex-direction: column;
-  padding-top: 30vh;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+  overflow: hidden;
 }
 
 /* 별똥별 */
@@ -178,12 +191,17 @@ export default {
 /* 달 폭발 */
 .dot {
   position: relative;
-  width: clamp(150px, 15vw, 300px);
-  height: clamp(150px, 15vw, 300px);
+  width: clamp(140px, 14vw, 260px);
+  height: clamp(140px, 15vw, 260px);
+  margin: 0, auto;
   background: rgba(250, 205, 20, 0.8);
   border-radius: 50%;
   box-shadow: 0 0 10px rgba(250, 205, 20, 0.8);
   cursor: pointer;
+}
+.dot:hover {
+  background: rgba(250, 205, 20, 1);
+  box-shadow: 0 0 15px rgba(250, 205, 20, 1);
 }
 .dot.explode {
   animation: shadeoutMoon 3s linear 1;
@@ -241,10 +259,13 @@ export default {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 12px;
 }
 .ment {
-  position: relative;
   color: rgba(250, 205, 20, 0.4);
+  font-size: clamp(14px, 2vw, 18px);
+  text-align: center;
+  margin-top: 8px;
   opacity: 1;
   transition: opacity 3s ease;
 }
@@ -258,7 +279,7 @@ export default {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 3vh;
+  gap: 16px;
 }
 .fment {
   display: flex;
