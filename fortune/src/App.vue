@@ -1,5 +1,5 @@
 <script setup>
-import Fortune from './components/Fortune.vue';
+import Fortune from '@/Fortune.vue';
 </script>
 
 <template>

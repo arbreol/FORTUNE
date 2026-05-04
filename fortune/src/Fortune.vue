@@ -25,8 +25,8 @@
 
 <script>
 import { ref, onMounted } from 'vue';
-import data from '@/../fortune.json';
-import soundURL from '@/assets/Ta_Da.mp3';
+import data from '../db.json';
+import soundURL from './assets/Ta_Da.mp3';
 export default {
   name: 'fortune',
   setup() {
